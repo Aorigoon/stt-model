@@ -1,0 +1,54 @@
+# Tiny config for the CPU smoke test only. Same architecture, ~0.4M params.
+# Not for real training.
+
+model:
+  d_model: 64
+  n_layers: 2
+  n_heads: 2
+  ff_dim: 256
+  conv_kernel: 15
+  dropout: 0.0
+  adapter_bottleneck: 32
+  languages: ["en", "zh", "hi", "es", "ar"]
+  vocab_size: 512
+  predictor_hidden: 64
+  predictor_layers: 2
+  joint_dim: 64
+  chunk_ms: 80
+  left_context_frames: 1000000 # effectively unlimited (streaming == offline)
+  subsample_stride: 4
+
+frontend:
+  sample_rate: 16000
+  n_mels: 80
+  n_fft: 400 # must equal win_length (see configs/base.yaml)
+  win_length: 400
+  hop_length: 160
+  f_min: 0
+  f_max: 8000
+
+training:
+  batch_size: 4
+  grad_accum: 1
+  epochs: 10
+  max_steps: 40
+  lr: 0.003
+  warmup_steps: 5
+  min_lr_ratio: 0.1
+  weight_decay: 0.0
+  betas: [0.9, 0.98]
+  eps: 1.0e-09
+  grad_clip: 1.0
+  amp_dtype: null
+  grad_checkpointing: false
+  num_workers: 0
+  val_fraction: 0.2
+  seed: 42
+  log_every_steps: 5
+  save_every_steps: 20
+  wer_every_steps: 0
+  wer_max_utterances: 10
+
+decoding:
+  max_symbols_per_frame: 10
+  blank_id: 0

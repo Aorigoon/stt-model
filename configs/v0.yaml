@@ -1,0 +1,68 @@
+# v0 config: same as base.yaml, but epochs 35 (not 100).
+# 100 epochs would be ~45-90 T4 hours (outside the 30 h/week Kaggle budget)
+# and risks overfitting on ~50 h of data. 35 epochs ≈ ~15-30 T4 hours.
+# 5 languages: en, zh, hi (Hindustani: Hindi+Urdu, one expert), es, ar.
+# Training target: Kaggle T4 (16 GB), 30 h/week budget.
+
+model:
+  d_model: 320
+  n_layers: 12
+  n_heads: 4
+  ff_dim: 1280
+  conv_kernel: 31
+  dropout: 0.1
+  # Per-language adapter bottleneck dim (one adapter per layer per language).
+  # 256 -> ~2.0M params per language, ~9.9M for all 5.
+  adapter_bottleneck: 256
+  languages: ["en", "zh", "hi", "es", "ar"]
+  vocab_size: 4096 # upper bound; actual size comes from the vocab file
+  predictor_hidden: 320
+  predictor_layers: 2
+  joint_dim: 512
+  # Streaming: 80 ms chunks (8 mel frames -> 2 encoder frames of 40 ms each).
+  chunk_ms: 80
+  # Left context kept in the attention cache during streaming, in encoder
+  # frames (40 ms each). 128 frames ~= 5.1 s of past context.
+  left_context_frames: 128
+  subsample_stride: 4 # 2x2 conv subsampling -> 40 ms encoder frames
+
+frontend:
+  sample_rate: 16000
+  n_mels: 80
+  # n_fft MUST equal win_length: torch.stft frames on n_fft, and the
+  # streaming frontend's frame-boundary math assumes frames are exactly
+  # win_length samples long. 400 is not a power of two; the cost is negligible.
+  n_fft: 400
+  win_length: 400 # 25 ms window
+  hop_length: 160 # 10 ms hop
+  f_min: 0
+  f_max: 8000
+
+training:
+  batch_size: 8 # per-step batch; joint logits are (B, T, U+1, V) fp32
+  grad_accum: 4 # effective batch = 8 * 4 = 32
+  epochs: 35
+  max_steps: null # set to cap training (e.g. for a Kaggle session)
+  lr: 0.001
+  warmup_steps: 2000
+  min_lr_ratio: 0.1 # cosine decay floor, as a fraction of peak lr
+  weight_decay: 0.01
+  betas: [0.9, 0.98]
+  eps: 1.0e-09
+  grad_clip: 1.0
+  # Mixed precision: "fp16" (best on Kaggle T4), "bf16", or null to disable.
+  amp_dtype: "fp16"
+  # Gradient checkpointing on conformer layers (saves activation memory).
+  grad_checkpointing: true
+  num_workers: 4
+  val_fraction: 0.02 # used only when no --val-manifest is given
+  seed: 42
+  log_every_steps: 50
+  save_every_steps: 2000
+  # Periodic val WER (greedy decode). 0 = only at the end of training.
+  wer_every_steps: 5000
+  wer_max_utterances: 200
+
+decoding:
+  max_symbols_per_frame: 10 # cap on non-blank emissions per encoder frame
+  blank_id: 0

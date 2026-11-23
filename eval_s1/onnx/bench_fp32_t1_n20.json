@@ -1,0 +1,37 @@
+{
+  "encoder": "eval_s1/onnx/encoder.onnx",
+  "joint": "eval_s1/onnx/joint_step.onnx",
+  "threads": 1,
+  "adapter_lang0_vs_lang2_maxdiff": 3.064779758453369,
+  "latency": {
+    "n": 20,
+    "final_chunk_latency_ms": {
+      "mean": 48.54450239981816,
+      "p50": 29.261762999794882,
+      "p90": 82.5140189999729,
+      "max": 84.3332089998512
+    },
+    "breakdown_ms": {
+      "frontend_ms": {
+        "mean": 2.1069694500056357,
+        "max": 11.950003999118053
+      },
+      "encoder_ms": {
+        "mean": 44.298029750189016,
+        "max": 81.23297699967225
+      },
+      "joint_ms": {
+        "mean": 2.1248621998893213,
+        "max": 6.7110509999110946
+      }
+    },
+    "rtf_offline": {
+      "mean": 0.07065780524005205,
+      "max": 0.10755959627105706
+    },
+    "rtf_chunked": {
+      "mean": 0.506082299089876,
+      "max": 0.6193962918620651
+    }
+  }
+}

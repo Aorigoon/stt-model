@@ -1,0 +1,104 @@
+{
+  "encoder": "eval_s1/onnx/encoder.onnx",
+  "joint": "eval_s1/onnx/joint_step.onnx",
+  "threads": 0,
+  "adapter_lang0_vs_lang2_maxdiff": 3.064779758453369,
+  "latency": {
+    "n": 20,
+    "final_chunk_latency_ms": {
+      "mean": 97.7402639000502,
+      "p50": 97.83711450018018,
+      "p90": 160.1524520001476,
+      "max": 193.86798899995483
+    },
+    "breakdown_ms": {
+      "frontend_ms": {
+        "mean": 8.564383500151962,
+        "max": 67.50612599989836
+      },
+      "encoder_ms": {
+        "mean": 79.96213264977996,
+        "max": 167.4489219994939
+      },
+      "joint_ms": {
+        "mean": 9.194208149983751,
+        "max": 64.04633400052262
+      }
+    },
+    "rtf_offline": {
+      "mean": 0.20274597437232056,
+      "max": 0.39870762377468294
+    },
+    "rtf_chunked": {
+      "mean": 2.2608112521464974,
+      "max": 3.411057979983718
+    }
+  },
+  "wer": {
+    "lang": "en",
+    "n": 15,
+    "wer": 0.6447876447876448,
+    "samples": [
+      {
+        "ref": "STEPPING OUT OF HIS HIDING PLACE",
+        "hyp": "stuping out of his highing place"
+      },
+      {
+        "ref": "LEFT TO GOD AND NATURE AND THEMSELVES",
+        "hyp": "leftigod in nature and them selves"
+      },
+      {
+        "ref": "AN INDIAN TRAIL LED UP THE RIVER FROM",
+        "hyp": "and in then traw let up the raver from"
+      },
+      {
+        "ref": "ALREADY YOU MAY BE HAVING DREAMS IN YOUR HEAD",
+        "hyp": "or ridinabian and dreams ner in"
+      },
+      {
+        "ref": "OR SAID MY LETTER OR SHOWN SURPRISE IN SOME WAY",
+        "hyp": "oside my lough's u oshuncipres in some way"
+      },
+      {
+        "ref": "MANTELISH TALKS OF SOMETHING HE CALLS PROXIMITY INFLUENCE",
+        "hyp": "mantelish talxips unpinhicals pox omidian floven"
+      },
+      {
+        "ref": "PART TWO SOME CHRISTIAN SUBJECTS",
+        "hyp": "part su some cristions up its"
+      },
+      {
+        "ref": "RIGHT THERE ON HARVEST MOON THEY DID HE SAID IT WAS FAYLE",
+        "hyp": "whent there on hearvest monon they did he said i was fail"
+      },
+      {
+        "ref": "RUBY GILLIS HAD CHARMED ALL HER WARTS AWAY TRUE'S YOU LIVE WITH A MAGIC PEBBLE THAT OLD MARY JOE FROM THE CREEK GAVE HER",
+        "hyp": "rybigus a time all her ords way susuled with a magipoble that old marry joh fun the creek gave her"
+      },
+      {
+        "ref": "WHICH HERODOTUS RELATES OF THE EGYPTIANS STRABO SARDUS AND AUBANUS BOHEMUS OF MANY OTHER NATIONS AND THOSE THAT PRESCRIBED PHYSIC",
+        "hyp": "which her a doad is relates of the had gipshions strobbos serdisten obidesbutiomous a many othernations and these that proscribed fisic"
+      },
+      {
+        "ref": "YOUR ANSWER IS SUBLIME AND WORTHY THE LET HIM DIE OF CORNEILLE ONLY WHEN HORACE MADE THAT ANSWER THE SAFETY OF ROME WAS CONCERNED",
+        "hyp": "youngs resublime and where thing though let him di of county of only would horse made that insert the safety of ro was consirned"
+      },
+      {
+        "ref": "HE HARDLY APPRECIATED WHAT AN ADMIRABLE AIDE HE HAD LEFT BEHIND HIM IN HIS WIFE KEMP SAT UPON THE TOP STEP AND LEANED HIS BACK AGAINST THE RAILING",
+        "hyp": "he hardly a pressiated would in had merbo at he had lefty hign tom in his whif campsatipon the tops that and leand his back a densh the railing"
+      },
+      {
+        "ref": "YOU TALK AS IF IT WERE A REAL FARM INSTEAD OF A PLACE NO ONE WOULD HAVE AS A GIFT UNCLE JOHN LOOKED SOBER AGAIN ANYONE LIVE ON THE PLACE MAJOR HE INQUIRED",
+        "hyp": "you tall gesive fit our real fom stedive of plice no one what have as i gived on cleal john looks obre genth and he one live on the place may joy he in courd"
+      },
+      {
+        "ref": "SOMETHING ELSE APART FROM OUR THREE MAIN INTERESTS IS A PHENOMENON THAT LOOKS LIKE WHAT ONE MIGHT CALL AN ALTERNATING SERIES OF FALLS OF FISHES WHATEVER THE SIGNIFICANCE MAY BE",
+        "hyp": "something else opar from mere thramy intrists is a fenom anothetle clite what one might call and all trinating serus of falls of his otce whateved the signifigon's may be"
+      },
+      {
+        "ref": "THAT HE MAY NOT MAKE A MISTAKE AND FALL INTO THE ENEMY'S HANDS IT IS ESSENTIAL FOR HIM TO COMBINE HIS MOVEMENTS WITH THOSE OF THE COMMANDER IN CHIEF ON HIS WAY HOME FROM VORONTSOVO",
+        "hyp": "and he mean out make come a stake conful into the inmimies hims it sacenchal for him to combine his moven's withos of the commender in teaf on his way home from vorunsovo"
+      }
+    ]
+  }
+}

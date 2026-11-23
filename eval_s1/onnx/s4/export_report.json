@@ -1,0 +1,17 @@
+{
+  "encoder": {
+    "path": "eval_s1/onnx/s4/encoder.onnx",
+    "max_diff": {
+      "enc": 2.384185791015625e-06,
+      "out_lengths": 0.0
+    }
+  },
+  "joint_step": {
+    "path": "eval_s1/onnx/s4/joint_step.onnx",
+    "max_diff": {
+      "logits": 6.67572021484375e-06,
+      "h_out": 1.7881393432617188e-07,
+      "c_out": 2.980232238769531e-07
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "checkpoint": "checkpoints/s1/runs/v0-s1/best.pt",
+  "samples": [
+    {
+      "lang": "ar",
+      "path": "/home/hatch/workspace/stt-project/kaggle_upload/data/processed/ar/common_voice_ar_24035506.wav",
+      "duration_s": 2.2,
+      "expected": "ممتاز.",
+      "predicted": "أمتى س",
+      "decode_s": 3.1,
+      "rtf": 1.414
+    },
+    {
+      "lang": "en",
+      "path": "/home/hatch/workspace/stt-project/kaggle_upload/data/processed/en/7113-86041-0020.wav",
+      "duration_s": 2.33,
+      "expected": "STEPPING OUT OF HIS HIDING PLACE",
+      "predicted": "stuping out of his highing place",
+      "decode_s": 3.4,
+      "rtf": 1.459
+    },
+    {
+      "lang": "es",
+      "path": "/home/hatch/workspace/stt-project/kaggle_upload/data/processed/es/8882_10139_001377.wav",
+      "duration_s": 10.16,
+      "expected": "que cesó ante aquella explosión como por encanto basta con esto dijo no quiero más",
+      "predicted": "que se so ante aquella explosión como por en camto fasta con esto dijo no quiero más",
+      "decode_s": 16.3,
+      "rtf": 1.604
+    },
+    {
+      "lang": "hi",
+      "path": "/home/hatch/workspace/stt-project/kaggle_upload/data/processed/hi/common_voice_ur_31823001.wav",
+      "duration_s": 2.16,
+      "expected": "ٹھنڈی ہوا چل رہی تھی",
+      "predicted": "انڈی اوجل دہیتھی",
+      "decode_s": 3.09,
+      "rtf": 1.432
+    },
+    {
+      "lang": "zh",
+      "path": "/home/hatch/workspace/stt-project/kaggle_upload/data/processed/zh/common_voice_zh-CN_22053475.wav",
+      "duration_s": 2.33,
+      "expected": "努伊利。",
+      "predicted": "龙密利",
+      "decode_s": 3.22,
+      "rtf": 1.385
+    }
+  ]
+}

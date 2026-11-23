@@ -1,0 +1,10 @@
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/en_04.wav", "transcript": "how are you today", "lang": "en", "duration": 1.615}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/en_05.wav", "transcript": "see you tomorrow", "lang": "en", "duration": 0.893}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/zh_04.wav", "transcript": "明天见", "lang": "zh", "duration": 1.491}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/zh_05.wav", "transcript": "谢谢你", "lang": "zh", "duration": 0.912}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/hi_04.wav", "transcript": "यह एक परीक्षण है", "lang": "hi", "duration": 0.856}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/hi_05.wav", "transcript": "کل ملیں گے", "lang": "hi", "duration": 1.645}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/es_04.wav", "transcript": "hasta mañana", "lang": "es", "duration": 1.987}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/es_05.wav", "transcript": "muchas gracias", "lang": "es", "duration": 1.842}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/ar_04.wav", "transcript": "أراك غدا", "lang": "ar", "duration": 1.825}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/ar_05.wav", "transcript": "شكرا لك", "lang": "ar", "duration": 1.094}

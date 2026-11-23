@@ -1,0 +1,20 @@
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/en_00.wav", "transcript": "hello world", "lang": "en", "duration": 1.972}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/en_01.wav", "transcript": "the quick brown fox", "lang": "en", "duration": 1.105}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/en_02.wav", "transcript": "good morning everyone", "lang": "en", "duration": 1.394}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/en_03.wav", "transcript": "this is a test", "lang": "en", "duration": 1.636}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/zh_00.wav", "transcript": "你好世界", "lang": "zh", "duration": 1.847}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/zh_01.wav", "transcript": "今天天气很好", "lang": "zh", "duration": 1.615}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/zh_02.wav", "transcript": "我喜欢学习", "lang": "zh", "duration": 1.437}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/zh_03.wav", "transcript": "这是一个测试", "lang": "zh", "duration": 1.669}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/hi_00.wav", "transcript": "नमस्ते दुनिया", "lang": "hi", "duration": 0.858}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/hi_01.wav", "transcript": "आज मौसम अच्छा है", "lang": "hi", "duration": 1.952}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/hi_02.wav", "transcript": "السلام علیکم", "lang": "hi", "duration": 1.748}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/hi_03.wav", "transcript": "آج موسم اچھا ہے", "lang": "hi", "duration": 1.244}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/es_00.wav", "transcript": "hola mundo", "lang": "es", "duration": 1.357}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/es_01.wav", "transcript": "buenos días", "lang": "es", "duration": 1.917}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/es_02.wav", "transcript": "esto es una prueba", "lang": "es", "duration": 0.855}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/es_03.wav", "transcript": "cómo estás hoy", "lang": "es", "duration": 1.29}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/ar_00.wav", "transcript": "مرحبا بالعالم", "lang": "ar", "duration": 1.673}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/ar_01.wav", "transcript": "اليوم الطقس جميل", "lang": "ar", "duration": 1.05}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/ar_02.wav", "transcript": "هذا اختبار", "lang": "ar", "duration": 1.441}
+{"path": "/home/hatch/workspace/stt-project/smoke/dummy/wav/ar_03.wav", "transcript": "كيف حالك اليوم", "lang": "ar", "duration": 1.369}
